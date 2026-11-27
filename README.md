@@ -11,6 +11,8 @@ A **real-time microphone audio capture, FFT low-pass filtering, RMS silence supp
 
 ## 🚀 Run in MATLAB
 
+- **Environment:** **MATLAB** (uses `audiorecorder`, `fft`, `ifft`, `rms`, `surf`)
+
 ```matlab
 run('Audio_Visualizer.m')
 ```
