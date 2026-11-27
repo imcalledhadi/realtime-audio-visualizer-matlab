@@ -19,12 +19,12 @@ run('Audio_Visualizer.m')
 
 ## 📂 Repository Contents
 
-- `Audio_Visualizer.m` — Real-time MATLAB visualization script
-- `docs/Project Report.pdf` — Full Signals & Systems report
-- `docs/Project Proposal.pdf` — Project proposal
-- `docs/Real-Time Audio Visualization Presentation.pptx` — Presentation slides
+- `Audio_Visualizer.m` - Real-time MATLAB visualization script
+- `docs/Project Report.pdf` - Full Signals & Systems report
+- `docs/Project Proposal.pdf` - Project proposal
+- `docs/Real-Time Audio Visualization Presentation.pptx` - Presentation slides
 
 ## 👥 Authors
 
-- **Muhammad Abdul Hadi** (`FA23-BCE-056`) — [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
+- **Muhammad Abdul Hadi** (`FA23-BCE-056`) - [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
 - **Muhammad Affan** (`FA23-BCE-057`)
